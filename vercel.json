@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "src/app/api/audit/route.ts": {
+      "maxDuration": 30
+    },
+    "src/app/api/x402-tool/route.ts": {
+      "maxDuration": 25
+    }
+  }
+}

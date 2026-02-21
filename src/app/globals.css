@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { height: 100%; }
+
+body {
+  height: 100%;
+  background: #000000;
+  color: #FFFFFF;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  font-size: 13px;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #252633; border-radius: 2px; }
+
+::selection { background: rgba(255, 255, 255, 0.2); }
+
+:focus-visible { outline: 1px solid rgba(255, 255, 255, 0.4); outline-offset: -1px; }
+
+input, button, textarea, select { font-family: inherit; }
+
+@layer utilities {
+  .tabular { font-variant-numeric: tabular-nums; }
+}
